@@ -8,3 +8,6 @@ result-*
 # Python
 *.pyc
 __pycache__
+
+# Misc
+.DS_Store
