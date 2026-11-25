@@ -81,14 +81,14 @@
   },
   "wolf-den": {
     "stable": {
-      "digest": "sha256:8aa5e3ab0696d7606a4a6a00c7b8e5539498d5c9e839a4e1a53a4331849bceb8",
+      "digest": "sha256:c457b33e729a664009c30546d430693795ac8833aa81c13436feff4d64284a34",
       "image": "ghcr.io/games-on-whales/wolf-den",
       "tag": "stable"
     }
   },
   "wolf-ui": {
     "main": {
-      "digest": "sha256:cd6de1158b29068e4a4d4ce6312976067517239be97200a391be758a6ddfcf9b",
+      "digest": "sha256:1bdaf38f0fe2b6176fb8282477023513614e195b69fdf5c7a04fc2d7b70462f7",
       "image": "ghcr.io/games-on-whales/wolf-ui",
       "tag": "main"
     }
