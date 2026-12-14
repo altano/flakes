@@ -64,12 +64,12 @@
   },
   "wolf": {
     "alpha": {
-      "digest": "sha256:1e90e85a0527ea399e239efc9a1331d7fd702045c8540ec8cf0c816fdf090aa8",
+      "digest": "sha256:3744b8dfffa6d67b54891cebbf5ca9dda25a1410852bc4d6cb4d69cbfab56b88",
       "image": "ghcr.io/games-on-whales/wolf",
       "tag": "alpha"
     },
     "buildcache": {
-      "digest": "sha256:9f5b2caddf391c6e76872ef8ba6d2ed10fd45b05830f6c3d33cf763cb0f2b4b5",
+      "digest": "sha256:a31b8c456e5e0a9aec124b2b26aca6d2808bc8a89f33dd29669ef1f7db09aee5",
       "image": "ghcr.io/games-on-whales/wolf",
       "tag": "buildcache"
     },
